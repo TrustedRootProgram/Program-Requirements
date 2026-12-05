@@ -2,6 +2,22 @@
 
 Check here for official Trusted Root Program announcements and communications.
 
+# December 4, 2026
+# Microsoft to Remove Trust in P-256 Root Certificates
+
+Microsoft is accelerating efforts to strengthen the security of its trusted certificate ecosystem as part of our ongoing commitment to cryptographic security.
+
+Microsoft will remove trust in P-256 root certificates in the Microsoft Trusted Root Program.
+
+The planned removal implementation timeline is as follows:
+
+- **Windows:** February 23, 2027
+- **Microsoft Edge:** March 15, 2027
+- **Other Microsoft products and platforms:** Implementation plans and timelines are being evaluated, with additional details to follow.
+
+We are coordinating with affected Certificate Authorities and Microsoft product teams to support this transition and will provide further guidance as implementation details are finalized. Find more information on the changes to Edge Browser in their [blog post](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/).  
+
+
 # November 10, 2026
 # Microsoft Removes Remaining eMudhra Root Certificates from Trusted Root Program
 
@@ -12,7 +28,7 @@ Certificates that depend on these roots for trust may no longer validate unless 
 
 Organizations that rely on certificates issued under these hierarchies should assess potential impacts and transition to certificates chaining to trusted Certificate Authorities.
 
-Organizations with specific compatibility requirements may choose to establish local trust, subject to their own security assessments and organizational policies. Microsoft recommends carefully evaluating the associated risks before doing so. For more information on how to do this, please see: [Manager Certificate Stores in Windows Server] (https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/inspect-certificates-manage-certificate-stores). 
+Organizations with specific compatibility requirements may choose to establish local trust, subject to their own security assessments and organizational policies. Microsoft recommends carefully evaluating the associated risks before doing so. For more information on how to do this, please see: [Manager Certificate Stores in Windows Server](https://learn.microsoft.com/en-us/windows-server/identity/ad-cs/inspect-certificates-manage-certificate-stores). 
 
 For information about Microsoft's earlier response to the eMudhra certificate compromise, see the October 26, 2026 announcement below.
 
