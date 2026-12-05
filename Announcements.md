@@ -3,11 +3,11 @@
 Check here for official Trusted Root Program announcements and communications.
 
 # December 4, 2026
-# Microsoft to Remove Trust in P-256 Root Certificates
+# Microsoft to Remove Trust in ECDSA P-256 Root Certificates
 
 Microsoft is accelerating efforts to strengthen the security of its trusted certificate ecosystem as part of our ongoing commitment to cryptographic security.
 
-Microsoft will remove trust in P-256 root certificates in the Microsoft Trusted Root Program.
+Microsoft will remove trust in ECDSA P-256 root certificates in the Microsoft Trusted Root Program.
 
 The planned removal implementation timeline is as follows:
 
